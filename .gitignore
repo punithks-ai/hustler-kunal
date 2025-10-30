@@ -3,6 +3,9 @@
 /envjarvis/
 /envJarvis/
 
+# Ignore any envJarvis backups
+/envJarvis_backup/
+
 # Ignore Python cache and compiled files
 __pycache__/
 *.py[cod]
